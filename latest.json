@@ -1,0 +1,9 @@
+{
+  "product": "MEOWBO",
+  "version": "1.0.0",
+  "min_supported_version": "1.0.0",
+  "mandatory": false,
+  "notes": "Initial MEOWBO OTA manifest (placeholder until first .bin release)",
+  "url": "https://github.com/arafatriyad/meowbo-ota/releases/download/v1.0.0/meowbo-v1.0.0.bin",
+  "sha256": "PENDING_BIN_BUILD"
+}
